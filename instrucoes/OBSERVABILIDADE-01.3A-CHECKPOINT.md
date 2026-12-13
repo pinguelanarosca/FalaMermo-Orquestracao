@@ -4,7 +4,12 @@
 Preparar referência recuperável da árvore local antes da implementação da arquitetura aprovada. Não modificar código nem implementar.
 
 ## Autorizações
-O operador deve fornecer os caminhos absolutos locais de origem (somente leitura), diretório externo de checkpoints e relatório (escrita restrita), e a arquitetura OBSERVABILIDADE-02-ARQUITETURA.md, seção 8. Os caminhos previamente autorizados na instrução local continuam válidos. Sem caminho ou permissão necessária, registrar bloqueio e encerrar.
+O operador fornece no prompt os caminhos absolutos da origem (somente leitura), do diretório externo de checkpoint e do relatório (escrita restrita). Pode criar o diretório de destino quando expressamente autorizado. Sem permissão necessária, registrar bloqueio e encerrar.
+
+## Requisito arquitetural incorporado
+A seção 8 da arquitetura aprovada estabelece, como pré-condição: identificar o snapshot exato da extensão local e da build a homologar; criar checkpoint anterior às mudanças somente com autorização; preservar os arquivos locais relevantes, inclusive não rastreados, sem descartar alterações; registrar identidade dos arquivos e referência recuperável. O checkpoint de código é independente do checkpoint diagnóstico MV3. A integração futura permanece desativada por padrão até homologação.
+
+Esses requisitos estão integralmente operacionalizados nesta instrução para a etapa de checkpoint. Não é necessário localizar ou ler o relatório completo de arquitetura nesta etapa. A identificação da instalação ativa, quando não verificável com as permissões concedidas, permanece NÃO VERIFICADO. Não iniciar implementação.
 
 ## Operações autorizadas
 1. Confirmar diretório, versão do manifesto, identidade da árvore e build/dist existente. Distinguir Git da extensão de Git ancestral; hash ancestral não identifica a árvore. Não inspecionar perfil pessoal Chrome; instalação ativa sem evidência é NÃO VERIFICADO.
