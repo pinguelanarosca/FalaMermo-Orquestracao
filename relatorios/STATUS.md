@@ -37,3 +37,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T3A — Sondagem concluída
 [Relatório](OBSERVABILIDADE-03B-T3A-SONDAGEM.md): ambos os casos reproduziram FENCED com fixture na geração 1 e SW confirmando 2 no mesmo banco. Guarda funcionou corretamente na reprodução; causa histórica de T2B indeterminada. Próximo passo: [T4 correção exclusiva do isolamento da bateria](../instrucoes/OBSERVABILIDADE-01.3B-T4-CORRECAO-HARNESS.md), preservando produção e fortalecendo o oráculo de fencing deliberado. Regressão separada; lacunas de cobertura continuam abertas.
+
+## 01.3B-T4 — Correção do harness implementada
+[Relatório](OBSERVABILIDADE-03B-T4-CORRECAO-HARNESS.md): dois arquivos de teste alterados, origem da fixture separada, escritor real preservado e oráculo 9 fortalecido. Comportamento dinâmico não verificado. Próximo passo: [T5 regressão Chrome](../instrucoes/OBSERVABILIDADE-01.3B-T5-REGRESSAO.md). Homologação integral ainda depende das lacunas de cobertura.
