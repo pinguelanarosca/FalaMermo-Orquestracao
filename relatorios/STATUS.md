@@ -34,3 +34,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T3 — Diagnóstico estático concluído
 [Relatório](OBSERVABILIDADE-03B-T3-DIAGNOSTICO.md): FENCED antecede deduplicação; três ramos possíveis. Interferência fixture/SW é hipótese demonstrável como possibilidade, não causa comprovada das falhas. Próximo passo: [T3A sondagem focal](../instrucoes/OBSERVABILIDADE-01.3B-T3A-SONDAGEM.md), em cópia temporária instrumentada, preservando código original. Correção e instrumentação posterior continuam bloqueadas.
+
+## 01.3B-T3A — Sondagem concluída
+[Relatório](OBSERVABILIDADE-03B-T3A-SONDAGEM.md): ambos os casos reproduziram FENCED com fixture na geração 1 e SW confirmando 2 no mesmo banco. Guarda funcionou corretamente na reprodução; causa histórica de T2B indeterminada. Próximo passo: [T4 correção exclusiva do isolamento da bateria](../instrucoes/OBSERVABILIDADE-01.3B-T4-CORRECAO-HARNESS.md), preservando produção e fortalecendo o oráculo de fencing deliberado. Regressão separada; lacunas de cobertura continuam abertas.
