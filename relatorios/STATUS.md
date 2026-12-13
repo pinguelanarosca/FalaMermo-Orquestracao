@@ -40,3 +40,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T4 — Correção do harness implementada
 [Relatório](OBSERVABILIDADE-03B-T4-CORRECAO-HARNESS.md): dois arquivos de teste alterados, origem da fixture separada, escritor real preservado e oráculo 9 fortalecido. Comportamento dinâmico não verificado. Próximo passo: [T5 regressão Chrome](../instrucoes/OBSERVABILIDADE-01.3B-T5-REGRESSAO.md). Homologação integral ainda depende das lacunas de cobertura.
+
+## 01.3B-T5 — Regressão aprovada
+[Relatório](OBSERVABILIDADE-03B-T5-REGRESSAO.md): preflight aprovado, 21/21 Chrome aprovados, incluindo 3, 4 e 9. Somados aos 16 Node históricos, 37/37 aprovados no escopo preparado, não em uma única execução. Nenhuma falha aberta nessa bateria. Próximo passo: [T6 complemento focal de integração](../instrucoes/OBSERVABILIDADE-01.3B-T6-TESTES-INTEGRACAO.md), priorizando MV3, autorização, sigilo, IPC e concorrência antes de conectar coleta real. Homologação integral não verificada.
