@@ -43,3 +43,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T5 — Regressão aprovada
 [Relatório](OBSERVABILIDADE-03B-T5-REGRESSAO.md): preflight aprovado, 21/21 Chrome aprovados, incluindo 3, 4 e 9. Somados aos 16 Node históricos, 37/37 aprovados no escopo preparado, não em uma única execução. Nenhuma falha aberta nessa bateria. Próximo passo: [T6 complemento focal de integração](../instrucoes/OBSERVABILIDADE-01.3B-T6-TESTES-INTEGRACAO.md), priorizando MV3, autorização, sigilo, IPC e concorrência antes de conectar coleta real. Homologação integral não verificada.
+
+## Decisão do operador — Concluir logs com menos granularidade
+T6 suspensa; não iniciar testes complementares como gate intermediário. A autorização anterior para instrumentação estava bloqueada por decisão de orquestração agora superada pelo operador. Próxima execução consolidada: [01.3C unidades 4–8](../instrucoes/OBSERVABILIDADE-01.3C-CONCLUSAO-LOGS.md). Preservar infraestrutura existente e motor operacional; uma entrega única, seguida de validação consolidada. Lacunas de cobertura e divergência arquitetural previamente registradas permanecem não verificadas, sem aprovação implícita de mudanças arquiteturais. Não iniciar outras melhorias.
