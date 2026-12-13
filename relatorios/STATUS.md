@@ -25,3 +25,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T2 — Execução parcial
 [Relatório](OBSERVABILIDADE-03B-T2-RESULTADOS.md): 16 Node aprovados, nenhuma falha de asserção, 21 Chrome sem resultado. Erro de acesso a sendMessage e ENOTEMPTY na limpeza; causa ainda não determinada. Próximo passo: [T2A desbloqueio do harness](../instrucoes/OBSERVABILIDADE-01.3B-T2A-HARNESS.md), sem correção de produção. Não repetir Node nesta retomada. Homologação bloqueada.
+
+## 01.3B-T2A — Harness ajustado
+[Relatório](OBSERVABILIDADE-03B-T2A-HARNESS.md): preflight recebeu resposta real da extensão desativada e removeu perfil temporário próprio. Causa exata do erro original não comprovada. Os 21 cenários ainda sem resultado. Próximo passo: [T2B execução Chrome](../instrucoes/OBSERVABILIDADE-01.3B-T2B-EXECUCAO-CHROME.md). Preservar 16 aprovações Node anteriores; homologação permanece bloqueada.
