@@ -22,3 +22,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T1 — Criação parcial de testes
 [Relatório](OBSERVABILIDADE-03B-T1-TESTES.md): 37 testes/cenários declarados em cinco arquivos, nenhum executado. Cobertura incompleta de MV3, autorização, concorrência, limites e demais itens descritos no relatório. Próximo passo: [T2 execução preliminar](../instrucoes/OBSERVABILIDADE-01.3B-T2-EXECUCAO.md). Homologação e instrumentação continuam bloqueadas; completar cobertura após avaliar resultados.
+
+## 01.3B-T2 — Execução parcial
+[Relatório](OBSERVABILIDADE-03B-T2-RESULTADOS.md): 16 Node aprovados, nenhuma falha de asserção, 21 Chrome sem resultado. Erro de acesso a sendMessage e ENOTEMPTY na limpeza; causa ainda não determinada. Próximo passo: [T2A desbloqueio do harness](../instrucoes/OBSERVABILIDADE-01.3B-T2A-HARNESS.md), sem correção de produção. Não repetir Node nesta retomada. Homologação bloqueada.
