@@ -19,3 +19,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B — Implementação concluída, não homologada
 [Relatório de retomada](OBSERVABILIDADE-03B-INFRAESTRUTURA-RETOMADA.md): 11 arquivos alterados nesta retomada; unidades 1–3 declaradas implementadas, comportamento não verificado. Escritor no SW em vez de offscreen e limite de quatro origens exigem validação. Próximo passo: [01.3B-T1 criação de testes](../instrucoes/OBSERVABILIDADE-01.3B-T1-CRIACAO-TESTES.md), seguida de execução separada. Instrumentação bloqueada até avaliar resultados focados.
+
+## 01.3B-T1 — Criação parcial de testes
+[Relatório](OBSERVABILIDADE-03B-T1-TESTES.md): 37 testes/cenários declarados em cinco arquivos, nenhum executado. Cobertura incompleta de MV3, autorização, concorrência, limites e demais itens descritos no relatório. Próximo passo: [T2 execução preliminar](../instrucoes/OBSERVABILIDADE-01.3B-T2-EXECUCAO.md). Homologação e instrumentação continuam bloqueadas; completar cobertura após avaliar resultados.
