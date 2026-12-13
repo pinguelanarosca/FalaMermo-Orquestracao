@@ -1,0 +1,29 @@
+# 01.4 | Validação funcional consolidada dos logs
+
+## Objetivo
+Encerrar a implementação de observabilidade com uma única rodada prática de validação. Não abrir novas microetapas, auditorias ou melhorias. Verificar que os logs são úteis para localizar anomalias do STT, que a consulta/exportação funciona e que o motor STT/TTS continua operando corretamente. Não tratar verificações estáticas como prova de runtime.
+
+## Insumos
+- [Entrega das unidades 4–8](../relatorios/OBSERVABILIDADE-03C-CONCLUSAO-LOGS.md).
+- [Regressão anterior das unidades 1–3](../relatorios/OBSERVABILIDADE-03B-T5-REGRESSAO.md).
+- [Especificação consolidada](OBSERVABILIDADE-01.3C-CONCLUSAO-LOGS.md).
+A árvore atual inclui alterações legítimas das unidades 1–8 e testes. Identificar a base efetivamente testada por manifesto/hash dos arquivos pertinentes, sem repetir checkpoint, inventário ou arquitetura. Não exigir igualdade com o checkpoint anterior.
+
+## Execução única
+1. Executar uma vez as regressões existentes da infraestrutura:
+   - node --test tests/diagnostics-trace-schema.test.cjs tests/diagnostics-trace-producer.test.cjs
+   - node tests/diagnostics-trace-chrome.cjs
+   Preservar contagens e resultados; não confundir histórico com a versão atual. Executar também os testes existentes diretamente relacionados aos componentes STT/TTS modificados, escolhendo os comandos pelo projeto. Distinguir falhas anteriores das novas somente com evidência. Não repetir a suíte geral várias vezes.
+2. Fazer uma verificação ponta a ponta no Chrome isolado, usando fixtures e provedor simulado existentes ou um harness focal novo, com tarefa sintética de ditado e narração. Comparar coleta desligada versus ligada com os mesmos estímulos determinísticos. Conferir fluxo de áudio, decisões VAD, envio, hipóteses das réplicas, decisão/merge, revisão, inserção e TTS; ausência de mudança operacional observável. Não exigir chamada externa ao Gemini. Conferir que a trilha real contém eventos correlacionados e PCM autorizado, inclusive a configuração efetiva de idioma/modelo e as etapas anteriores e posteriores à consolidação textual. Confirmar lacunas explícitas quando não houver cobertura; não fabricar eventos para aprovar.
+3. Verificar na mesma rodada os controles essenciais: desligado por padrão, opt-in, associação por tarefa, revogação, ausência de retrocoleta, TTS separado, rejeição de remetente não autorizado e canários sintéticos de segredos. Exercitar retomada do SW e concorrência/pressão com limites reduzidos, quando a interface existente permitir. Verificar a ausência de impacto operacional e descarte silencioso. Não esgotar disco ou quota físicos. Registrar o que não conseguir testar; não iniciar investigação longa ou outra bateria complementar.
+4. Exercitar consulta e exportação pela Central real, com seleção por tarefa e bloco e filtros por réplica/sessão/revisão. Exportar dados sintéticos localmente; abrir ZIP32, verificar manifestos, hashes, índices, referências PCM, corte commitFence, lacunas, divisão em volumes sob limite controlado e exclusão/cancelamento quando disponível. Conferir que não há dados proibidos. ZIP32 em volumes é a implementação reportada; registrar a diferença em relação a ZIP64, sem substituí-la nesta execução.
+5. Medir apenas sinais disponíveis de latência e consumo sob o ensaio curto comparável; não inventar métricas ou iniciar testes de horas. Registrar quaisquer limites de desempenho que continuem não verificados. Classificar falhas concretas e propor somente correção necessária para concluir a funcionalidade, sem aplicá-la.
+
+## Permissões e restrições
+Código de produção, checkpoint, dist e testes existentes somente leitura. Permitida criação e execução de harnesses/testes focais novos exclusivamente em tests/ para cobrir o percurso real; sem modificar asserções existentes. Escrita de relatórios, logs e exportações sintéticas somente nos destinos externos autorizados. Chrome exclusivamente com perfil temporário próprio, sem credenciais reais, sem perfil pessoal, sem áudio de microfone real, sem acesso a provedores externos. Confirmar isolamento e bloquear rede externa; encerrar e limpar apenas processos/diretórios próprios. Verificar espaço antes dos testes, usar volumes pequenos, não instalar dependências, não elevar privilégios, não modificar motor ou arquitetura, não gerar distribuição nem fazer commit no projeto. Não executar T6 como etapa separada. Se algum ensaio exigir permissão ou interface ausente, registrar a limitação e continuar com os demais ensaios possíveis. Não abrir ciclo de correções ou diagnósticos adicionais.
+
+## Critério de entrega
+Uma única execução com resultado por área: regressão atual, funcionamento dos logs na tarefa, consulta/exportação, preservação do motor, privacidade/autorização e limites. Classificar APROVADO, FALHOU ou NÃO VERIFICADO com evidências e razão. Só recomendar uso local controlado quando os ensaios essenciais passarem; não declarar homologação integral se faltarem evidências. Separar problemas impeditivos de limitações que não impedem ensaio local. A instalação ativa, Gemini real e uso de áudio real não são autorizados nem verificados nesta etapa.
+
+## Entrega
+Relatório local OBSERVABILIDADE-04-VALIDACAO-FINAL.md e evidências no destino autorizado. Incluir comandos, identidade da base, contagens, resultados, amostra estrutural sanitizada dos logs e do pacote, diferenças observadas, limitações e recomendação objetiva: pronto para uso local controlado ou bloqueado por problema específico. Publicar exclusivamente versão sanitizada em relatorios/OBSERVABILIDADE-04-VALIDACAO-FINAL.md no repositório de orquestração. Não publicar transcrições, áudio, payloads, arquivos ZIP, logs brutos, credenciais ou caminhos pessoais. Publicar mesmo se parcial ou falho e confirmar publicação. No chat somente status, resultados essenciais, link e bloqueios. Encerrar.
