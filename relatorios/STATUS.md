@@ -16,3 +16,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B — Entrega parcial, não aceita como conclusão
 [Relatório parcial](OBSERVABILIDADE-03B-INFRAESTRUTURA.md): somente contrato inicial isolado, sem integração; unidades 1–3 incompletas, nenhum impedimento técnico apurado. [Retomada autorizável](../instrucoes/OBSERVABILIDADE-01.3B-RETOMADA.md). Manter as etapas seguintes bloqueadas até conclusão da infraestrutura.
+
+## 01.3B — Implementação concluída, não homologada
+[Relatório de retomada](OBSERVABILIDADE-03B-INFRAESTRUTURA-RETOMADA.md): 11 arquivos alterados nesta retomada; unidades 1–3 declaradas implementadas, comportamento não verificado. Escritor no SW em vez de offscreen e limite de quatro origens exigem validação. Próximo passo: [01.3B-T1 criação de testes](../instrucoes/OBSERVABILIDADE-01.3B-T1-CRIACAO-TESTES.md), seguida de execução separada. Instrumentação bloqueada até avaliar resultados focados.
