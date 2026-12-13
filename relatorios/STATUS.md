@@ -13,3 +13,6 @@ Manter telemetria operacional sanitizada. Modo de desenvolvimento opt-in, Indexe
 [Instruções](../instrucoes/OBSERVABILIDADE-01.3B-INFRAESTRUTURA.md). Unidades 1–3 somente; aguarda execução e autorização local. Testes e instrumentação posterior não autorizados nesta etapa.
 
 Os registros sintéticos anteriores não substituem os documentos integrais locais.
+
+## 01.3B — Entrega parcial, não aceita como conclusão
+[Relatório parcial](OBSERVABILIDADE-03B-INFRAESTRUTURA.md): somente contrato inicial isolado, sem integração; unidades 1–3 incompletas, nenhum impedimento técnico apurado. [Retomada autorizável](../instrucoes/OBSERVABILIDADE-01.3B-RETOMADA.md). Manter as etapas seguintes bloqueadas até conclusão da infraestrutura.
