@@ -6,5 +6,10 @@
 ## 01.2 — Arquitetura: concluída
 Manter telemetria operacional sanitizada. Modo de desenvolvimento opt-in, IndexedDB dedicado, segmentos imutáveis, recibos pós-commit, PCM em blobs referenciados, correlação por tarefa/bloco/réplica/revisão, lacunas explícitas e exportação consistente. Privacidade, revogação, limites e isolamento de desempenho obrigatórios. Nenhum teste dinâmico executado. Especificação integral permanece no arquivo local OBSERVABILIDADE-02-ARQUITETURA.md.
 
-## 01.3A — Checkpoint: aguardando entrega
-Não iniciar implementação antes de verificar o checkpoint. Os relatórios anteriores acima são registros sintéticos, não substituem os documentos integrais locais.
+## 01.3A — Checkpoint: concluído e aceito
+[Relatório](OBSERVABILIDADE-03A-CHECKPOINT.md): 243 arquivos, 30.765.617 bytes, comparação origem/cópia sem divergências segundo o agente. Instalação ativa não verificada. Espaço livre observado antes da cópia: 2.227.040.256 bytes.
+
+## 01.3B — Infraestrutura: instruções publicadas
+[Instruções](../instrucoes/OBSERVABILIDADE-01.3B-INFRAESTRUTURA.md). Unidades 1–3 somente; aguarda execução e autorização local. Testes e instrumentação posterior não autorizados nesta etapa.
+
+Os registros sintéticos anteriores não substituem os documentos integrais locais.
