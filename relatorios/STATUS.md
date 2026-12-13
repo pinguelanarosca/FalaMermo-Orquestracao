@@ -31,3 +31,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T2B — Bateria Chrome concluída com falhas
 [Relatório](OBSERVABILIDADE-03B-T2B-RESULTADOS-CHROME.md): 19 aprovados, 2 falhos FENCED nos cenários 3 e 4; nenhum ignorado ou sem resultado. Acumulado com Node: 35/37 aprovados. Causa indeterminada e cobertura incompleta. Próximo passo: [T3 diagnóstico focal](../instrucoes/OBSERVABILIDADE-01.3B-T3-DIAGNOSTICO.md). Correção, homologação e instrumentação não autorizadas nesta etapa.
+
+## 01.3B-T3 — Diagnóstico estático concluído
+[Relatório](OBSERVABILIDADE-03B-T3-DIAGNOSTICO.md): FENCED antecede deduplicação; três ramos possíveis. Interferência fixture/SW é hipótese demonstrável como possibilidade, não causa comprovada das falhas. Próximo passo: [T3A sondagem focal](../instrucoes/OBSERVABILIDADE-01.3B-T3A-SONDAGEM.md), em cópia temporária instrumentada, preservando código original. Correção e instrumentação posterior continuam bloqueadas.
