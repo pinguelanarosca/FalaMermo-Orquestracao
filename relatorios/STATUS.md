@@ -28,3 +28,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## 01.3B-T2A — Harness ajustado
 [Relatório](OBSERVABILIDADE-03B-T2A-HARNESS.md): preflight recebeu resposta real da extensão desativada e removeu perfil temporário próprio. Causa exata do erro original não comprovada. Os 21 cenários ainda sem resultado. Próximo passo: [T2B execução Chrome](../instrucoes/OBSERVABILIDADE-01.3B-T2B-EXECUCAO-CHROME.md). Preservar 16 aprovações Node anteriores; homologação permanece bloqueada.
+
+## 01.3B-T2B — Bateria Chrome concluída com falhas
+[Relatório](OBSERVABILIDADE-03B-T2B-RESULTADOS-CHROME.md): 19 aprovados, 2 falhos FENCED nos cenários 3 e 4; nenhum ignorado ou sem resultado. Acumulado com Node: 35/37 aprovados. Causa indeterminada e cobertura incompleta. Próximo passo: [T3 diagnóstico focal](../instrucoes/OBSERVABILIDADE-01.3B-T3-DIAGNOSTICO.md). Correção, homologação e instrumentação não autorizadas nesta etapa.
