@@ -46,3 +46,6 @@ Os registros sintéticos anteriores não substituem os documentos integrais loca
 
 ## Decisão do operador — Concluir logs com menos granularidade
 T6 suspensa; não iniciar testes complementares como gate intermediário. A autorização anterior para instrumentação estava bloqueada por decisão de orquestração agora superada pelo operador. Próxima execução consolidada: [01.3C unidades 4–8](../instrucoes/OBSERVABILIDADE-01.3C-CONCLUSAO-LOGS.md). Preservar infraestrutura existente e motor operacional; uma entrega única, seguida de validação consolidada. Lacunas de cobertura e divergência arquitetural previamente registradas permanecem não verificadas, sem aprovação implícita de mudanças arquiteturais. Não iniciar outras melhorias.
+
+## 01.3C — Implementação das unidades 4–8 entregue
+[Relatório](OBSERVABILIDADE-03C-CONCLUSAO-LOGS.md): 27 arquivos alterados, sintaxe de 23 JS e carregamento conferidos estaticamente; instrumentação, consulta e exportação implementadas. Exportador ZIP32 em volumes em vez de ZIP64 único; comportamento Chrome/STT/TTS ainda não verificado. Próximo passo: [01.4 validação funcional consolidada](../instrucoes/OBSERVABILIDADE-01.4-VALIDACAO-FINAL.md). Não abrir microetapas, não corrigir produção sem decisão do operador. T6 permanece suspensa.
