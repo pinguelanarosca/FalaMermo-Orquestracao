@@ -1,0 +1,20 @@
+# VISUAL-07A | Indicadores de estado do HUD Glass
+
+## Objetivo
+Implementar apenas o padrão de indicadores de estado aprovado anteriormente: cor semântica, brilho interno e feixe de luz percorrendo a moldura/barra, com comunicação textual vertical discreta. Preservar a identidade Glass e o layout atual. Não redesenhar outros elementos.
+
+## Ambiente
+O projeto oficial é indicado pelo operador. A coleta real de diagnóstico pode estar em andamento na extensão ativa. Não editar, recarregar ou reinstalar a extensão oficial durante esta execução. Criar uma cópia de trabalho temporária exclusiva no destino autorizado pelo operador, a partir dos arquivos de código/recursos atuais necessários para o HUD e seus testes. Não copiar perfis Chrome, bancos, logs, áudio, credenciais, arquivos de dados privados ou diretórios alheios. Se o destino existir, não sobrescrever: informar o conflito. Registrar hashes dos arquivos originais afetados. A integração final será autorizada separadamente após o término da coleta. Não publicar código-fonte.
+
+## Identidade e comportamento
+- Cores por função: Ditado #20DF85; Narração #268CE6; Lens #F58C26; Intérprete #AD50E6; Tradutor #19D4E5. Cores de ocorrência: sucesso #26DF55; atenção #EBC629; erro #ED3950; pausado #E8EDF2; inativo #687483. Não confundir função com severidade. Não usar uma cor única para todas as tarefas.
+- Moldura/rail existente com iluminação interna e feixe luminoso discreto em movimento apenas durante execução efetiva. Não preencher a barra com cor sólida. Nas tarefas pausadas, finalizadas, canceladas ou inativas, manter representação estática coerente; erro/atenção não deve parecer execução ativa. Preservar formas e transparências configuradas.
+- No HUD recolhido, a barra vertical continua comunicando a função/estado mesmo sem expandir. Para tarefas simultâneas, alternar as cores das funções realmente ativas de forma suave, sem criar falsa execução nem apagar uma ocorrência prioritária.
+- Texto vertical em CAIXA ALTA, leitura de baixo para cima, sem caixa/fundo próprio, com a cor da ocorrência. Prioridade: erro > atenção/pendência > recuperação/confirmação > mensagens rotineiras. GRAVANDO, NARRANDO e estados rotineiros têm prioridade baixa, pois a moldura já comunica execução. Não criar pop-ups/toasts operacionais. Usar os estados e eventos existentes; não inventar alertas ou inferir falha sem sinal real. Não manter alerta após resolução. Preservar controles, comportamento de rolagem e velocidades existentes.
+- Transparência atua sobre fundos, não deve tornar textos, ícones, bordas ou luz ilegíveis. Respeitar escolhas do usuário e estados simultâneos. Não mudar controles de transparência nesta etapa.
+
+## Escopo de edição
+Somente apresentação e projeção de estados já existentes no HUD (por exemplo content.css e trechos de renderização em content.js/global-hud.js, conforme a árvore atual). Não modificar lógica STT/TTS, VAD, captura, transmissão, arbitragem, storage, recuperação, diagnósticos, permissões ou configuração operacional. Não mudar waveform, geometria, cards, carrosséis, popups ou painel de opções nesta entrega. Não alterar a distribuição nem o projeto oficial; preparar diff seletivo da cópia para futura integração, sem substituir a árvore inteira. Nenhuma dependência nova.
+
+## Verificação e entrega
+Conferir a aparência em estados inativo, ditado, narração, pausa, atenção, erro e concorrência, usando fixture de HUD ou Chrome descartável com dados sintéticos, sem iniciar microfone/provedor real. Verificar contraste, estado estático/animado, texto prioritário e manutenção do layout. Não abrir auditoria geral. Gerar prévia visual local (captura ou HTML) e relatório único com arquivos alterados, hashes originais, resultados e limitações, mais caminho do diff local. O relatório sanitizado deve ser publicado em relatorios/VISUAL-07A-INDICADORES-ESTADO.md neste repositório. Não publicar código, capturas de dados privados ou caminhos pessoais. Confirmar publicação. Não integrar a cópia ao projeto oficial nem recarregar a extensão ativa. Encerrar.
