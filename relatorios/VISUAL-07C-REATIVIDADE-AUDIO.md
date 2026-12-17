@@ -1,0 +1,13 @@
+# VISUAL-07C — Reatividade das animações ao áudio
+
+**EXECUTADO:** ligação de níveis PCM efêmeros ao adaptador das animações de Ditado e Narração em cópia de trabalho. O Ditado mede RMS do buffer já recebido pelo manipulador; a Narração mede as amostras entregues pelo worklet durante a reprodução. Somente nível numérico de 0 a 1 e identidade da tarefa/requisição são transmitidos. A observação não cria captura, AudioContext, analyser ou cópia de PCM, nem altera as amostras. O módulo visual aprovado manteve o SHA-256 `af286813dd35268c884de83de136f126b646a22e1e852b1c8e05b9ef3a85d02b`.
+
+O canal valida origem, tarefa e requisição, limita a emissão por tarefa a uma amostra por 50 ms e evita filas de envio. A amostra permanece apenas em memória, expira após 350 ms e não integra o catálogo nem os logs diagnósticos. Estados inativos, ausência de sinal e dados expirados fornecem nível zero. A medição TTS ocorre antes dos efeitos/gain, com envio somente quando o player está ativo e não silenciado.
+
+**VERIFICADO:** em Chrome descartável, áudio sintético produziu níveis de aproximadamente 0, 0,071 e 0,495 para ambos os tipos. Os níveis altos chegaram às instâncias das superfícies expandida, recolhida e barra. A pausa de Narração interrompeu atualizações e o nível expirou a zero; após suspensão da fonte de Ditado o nível também expirou. Uma emissão TTS pelo contexto de conteúdo foi recusada; o nível de Ditado permaneceu zero durante o ensaio da outra tarefa. Na execução final foram observadas 26 amostras STT e 99 TTS, com intervalos mínimos de chegada de 52,2 ms e 49,2 ms, respectivamente; agendamento de mensagens pode deslocar esses intervalos.
+
+A comparação sintética do worklet original com o alterado encontrou PCM e mensagens operacionais idênticos em 14.720 quadros, inclusive pausa, mudança de taxa e seek. `node --check` dos sete arquivos JavaScript alterados passou. O módulo aprovado e as alterações visuais anteriores foram preservados.
+
+**LIMITAÇÕES / NÃO VERIFICADO:** sem microfone real, Gemini real, instalação ativa ou execução completa do fluxo de Ditado. A saída sintética do worklet de captura foi entregue ao método usado pelo manipulador de produção, sem percorrer a abertura operacional de captura/VAD/transporte. O ensaio TTS usou o player real com tarefa e estado sintéticos preparados via depurador. Foram observadas chamadas `setState` e existência dos canvases, sem análise quantitativa de pixels. Fim e cancelamento reais dos pipelines, carga, múltiplas janelas e reconexão do service worker não receberam ensaio específico. A comparação isolada do worklet não prova todo o fluxo de reprodução.
+
+O diff seletivo acumulado de 07B+07C contém 12 arquivos. Não houve integração no projeto oficial nem publicação de código ou áudio.
