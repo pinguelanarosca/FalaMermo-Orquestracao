@@ -67,3 +67,6 @@ T6 suspensa; não iniciar testes complementares como gate intermediário. A auto
 
 ## VISUAL-07D — Integração definitiva autorizada
 [Instruções](../instrucoes/VISUAL-07D-INTEGRACAO-OFICIAL.md). Operador optou por integrar diretamente ao projeto e instalação existentes, sem criar outro perfil ou recadastrar contas e chaves. Checkpoint, integração seletiva, regressão focal e recarga segura condicionada à ausência de tarefas ativas e preservação dos dados/logs. Aguardando execução; aprovação visual real pendente.
+
+## VISUAL-07E — Fidelidade visual corrigida e verificada em isolamento
+[Relatório](VISUAL-07E-FIDELIDADE-VISUAL.md): identidade semântica corrigida para Intérprete (#AD50E6) e Tradutor (#19D4E5), Canvas expandido de 22 para 104 px no cenário de referência, opacidade e escala revistas, movimento real em standby e ativo, reação a PCM sintético. 145/145 Node, 7/7 grupos visuais, 4/4 barra, 21/21 infraestrutura e 24/24 integração simulada aprovados. Código integrado na árvore oficial, sem commit. Microfone físico, áudio acústico, Gemini real e perfil pessoal não verificados. Não há comprovação de recarga/uso na instalação ativa após 07E; não declarar implantação concluída. Próxima ação do operador: conferir após recarga segura da extensão existente, quando não houver tarefa ativa ou coleta pendente.
