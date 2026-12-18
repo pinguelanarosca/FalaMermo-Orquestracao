@@ -32,6 +32,16 @@ Os avisos que saíam acima da barra passaram para o indicador vertical, incluind
 - O cenário de avisos arquivou uma tarefa no armazenamento real da extensão de teste e releu seu texto no arquivo persistente. Confirmou prioridade, deduplicação, acesso ao fim da leitura manual, ausência de sobreposição de controles em 390 × 600 e 360 × 280 e retorno a “Pronto” após resolução e expiração. O cenário terminou sem pop-up acima do HUD.
 - A regressão focal Node passou em 88 de 88 casos de HUD, player PCM, schema e produtor da trilha. A sintaxe dos arquivos alterados e a equivalência do CSS externo com o CSS incorporado foram conferidas. Os hashes verificados do motor, worklets, registro de tarefas, manifesto, observabilidade e distribuição permaneceram iguais. A extensão descompactada dispensa build. O código oficial ficou sem commit.
 
+## Complementos da especificação atualizada
+
+**EXECUTADO** na mesma árvore oficial, com um segundo checkpoint seletivo dos três arquivos alterados. Os controles da barra se recolhem quando o ponteiro sai e não há foco de teclado ou interação. Voltam por hover, teclado ou toque e permanecem disponíveis durante menus e arraste. No repouso, o indicador usa a extensão útil da barra. O Canvas conserva a geometria e usa a barra inteira. Os controles ocultos ficam inertes e o HUD ocioso continua sem Canvas.
+
+Nos cinco tipos de cartão recolhido, o ícone e a cor identificam a tarefa. O nome continua disponível para tecnologia assistiva e no tooltip do ícone. Estado e controles foram preservados. Os cartões expandidos conservam os rótulos.
+
+**VERIFICADO** nesta rodada no Chrome 159.0.8154.112. Em 675 × 680, a barra manteve 46 × 551 px e o indicador passou de 104 px com controles visíveis para 533 px em repouso. A alternância também preservou a geometria em 360 × 280. Foram exercitados hover, cliques, Tab, Enter, menus, arraste e toque. O texto de aviso permaneceu íntegro na alternância, a rolagem manual alcançou o fim e o aviso de arquivamento foi exibido dentro da barra após a persistência do registro. As cinco prévias ganharam espaço, entre 46 e 88 px no conjunto medido.
+
+A regressão de áudio repetiu captura e quatro reproduções com PCM sintético de amplitudes próximas, pico, silêncio e retomada, nos cartões expandidos, recolhidos e no HUD. A fase foi fixada para medir a resposta ao nível e liberada para observar o decaimento. A fixture técnica expôs o player offscreen apenas na cópia de teste. A maior taxa média medida no receptor foi de 13,4 amostras por segundo. O código do player, os worklets, o motor e a observabilidade da árvore oficial conservaram seus hashes. A regressão focal atual passou em 88 de 88 testes Node. O código oficial ficou sem commit.
+
 ## Limites e recarga
 
 **NÃO VERIFICADO** com fala física, saída acústica, provedor externo ou no perfil pessoal aberto. O caminho da instalação existente coincide com a árvore oficial. A sessão não permitiu confirmar que as tarefas e a coleta do perfil em uso estavam encerradas. A recarga manual no mesmo perfil continua pendente e deve ocorrer depois de encerrar tarefas e coleta.
