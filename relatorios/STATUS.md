@@ -61,3 +61,9 @@ T6 suspensa; não iniciar testes complementares como gate intermediário. A auto
 
 ## VISUAL-07B — Animações integradas em cópia de trabalho
 [Relatório](VISUAL-07B-ANIMACOES-FUNDO.md): módulo preservado, cinco efeitos integrados nas três superfícies, ensaio sintético no Chrome isolado. Amplitude real indisponível no estado do HUD; reatividade STT/TTS não implementada. Projeto oficial não modificado. [Proposta 07C](../instrucoes/VISUAL-07C-REATIVIDADE-AUDIO.md): conexão passiva e limitada do nível do áudio existente, autorizável pelo operador; não implantar nem alterar o motor. Integração definitiva e aprovação visual ainda pendentes.
+
+## VISUAL-07C — Reatividade implementada em cópia
+[Relatório](VISUAL-07C-REATIVIDADE-AUDIO.md): nível PCM efêmero STT/TTS chegou às três superfícies em ensaio sintético; ausência de sinal e pausa levaram a zero; comparação focal preservou PCM do player e hash do módulo. Fluxo STT completo e provedores reais não verificados. Oficial intacta.
+
+## VISUAL-07D — Integração definitiva autorizada
+[Instruções](../instrucoes/VISUAL-07D-INTEGRACAO-OFICIAL.md). Operador optou por integrar diretamente ao projeto e instalação existentes, sem criar outro perfil ou recadastrar contas e chaves. Checkpoint, integração seletiva, regressão focal e recarga segura condicionada à ausência de tarefas ativas e preservação dos dados/logs. Aguardando execução; aprovação visual real pendente.
