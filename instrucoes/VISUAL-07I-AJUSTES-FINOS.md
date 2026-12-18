@@ -1,0 +1,14 @@
+VISUAL-07I. Execute em /home/Alee/Dev/FalaMermo-HUD-Glass com checkpoint seletivo.
+1. Ditado: corrija HUD e cartões recolhidos para ondas fluidas com propagação contínua e amplitude modulada pelo áudio, sem expansão uniforme ou alteração da espessura. Preserve gradientes, definição e margens.
+2. Transparência do texto vertical=40% da transparência do container, sem opacidade ancestral cumulativa.
+3. HUD ocioso: combine elementos das cinco waves com gradientes multicoloridos fluidos ao longo dos filamentos, movimento superior ao standby e inferior à execução. Transições contínuas entre ociosidade, execução e funções, sem cortes, apagões ou reinicialização. Sem captura adicional.
+4. HUD textual: uma mensagem visível por vez, inclusive ocioso. Timeout finito após leitura integral, prioridade e deduplicação preservadas. Após expiração, próxima mensagem ou estado operacional. Preserve registros.
+5. Corrija Play/Pause/Stop gerais e integração com controles individuais, preservando pausas manuais. Verifique efeitos reais.
+6. Transfira erros, alertas e diagnósticos do corpo dos cartões para detalhes da tarefa. Sinalize ocorrências pela cor do estado.
+7. Remova nomes redundantes das cinco funções dos cabeçalhos, mantendo ícone, cor, tooltip e nome acessível. Preserve informações operacionais necessárias.
+8. Remova caixa, fundo e bordas ao redor do texto ditado/narrado, preservando edição, seleção, rolagem e controles.
+9. Preserve HUD contextual: controles ocultos e inertes sem interação, texto ocupando altura útil; restaure controles e região central durante interação sem interromper rolagem ou alterar dimensões.
+Preserve requisitos da 07H, motores, áudio, VAD, PCM, APIs, distribuição, persistência, recuperação e observabilidade. Diagnostique, implemente, teste e corrija na mesma execução. Inventarie requisitos individualmente e valide cada um no Chrome com evidência específica. Classifique cada requisito EXECUTADO E VERIFICADO, EXECUTADO NÃO VERIFICADO, PARCIAL ou NÃO EXECUTADO. Informe motivo, evidência e trabalho restante para itens incompletos. Proibido declarar conclusão integral com requisitos incompletos ou não verificados. Testes genéricos não substituem evidências específicas. Diferencie ensaios sintéticos e perfil pessoal. Sem commit do código, reinstalação ou recarga durante tarefas/coleta ativa.
+Relatório:/home/Alee/Downloads/VISUAL-07I-AJUSTES-FINOS.md
+Evidências:/home/Alee/Downloads/VISUAL-07I-EVIDENCIAS/
+Publique somente relatório sanitizado em pinguelanarosca/FalaMermo-Orquestracao/relatorios/VISUAL-07I-AJUSTES-FINOS.md. Não publique código, credenciais, áudios, transcrições, logs brutos ou checkpoints. Chat: classificação individual, bloqueios e links.
