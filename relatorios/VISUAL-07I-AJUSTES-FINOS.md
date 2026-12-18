@@ -1,0 +1,23 @@
+# VISUAL-07I | Ajustes finos do HUD
+
+Implementação na árvore oficial, com inventário anterior à edição e checkpoint seletivo. A verificação usou o Chrome 159.0.8154.112 em runtime técnico descartável. A tabela classifica os nove requisitos pelo comportamento observado.
+
+| Requisito | Classificação | Evidência nesta execução |
+| --- | --- | --- |
+| 1. Propagação do Ditado | EXECUTADO E VERIFICADO | No HUD e no cartão recolhido, a mudança de amplitude apareceu primeiro perto da origem e depois na região distante. O traço central continuou com 0,95 px. As demais larguras medidas também se mantiveram. O ensaio com PCM sintético confirmou mudanças de pixels entre níveis fracos, pico e pausa, dentro das margens. |
+| 2. Transparência do texto vertical | EXECUTADO E VERIFICADO | Configurações estruturais de 0%, 50% e 100% produziram transparência de texto de 0%, 20% e 40%. Os ancestrais visíveis permaneceram com opacidade 1. |
+| 3. Ambiente e transições | EXECUTADO E VERIFICADO | O Canvas ocioso exibiu cinco famílias de cores, filamentos com gradiente, fitas, pontos e caracteres. O mesmo Canvas permaneceu montado entre ociosidade, execução e troca de função. A instrumentação técnica observou relógio monotônico, fases de mistura e velocidades de 0,130 em standby, 0,224 no ambiente e 0,678 no Ditado ativo. As amostras de transição permaneceram desenhadas. |
+| 4. Exclusividade do texto | EXECUTADO E VERIFICADO | Uma mensagem visual por vez. O ensaio aguardou os prazos reais e observou Erro, Alerta, Rotina e Pronto em cerca de 25 s. O erro duplicado apareceu uma vez. Outro ensaio chegou ao fim de um aviso longo pela leitura manual e confirmou a continuidade da rolagem ao revelar os controles. Arquivamento confirmado no armazenamento técnico. |
+| 5. Play, Pause e Stop | EXECUTADO E VERIFICADO | Cliques no Chrome acionaram o roteador e o player PCM. Pause geral suspendeu o contexto, confirmou no worklet e zerou a saída. Play retomou o participante da barreira e conservou a pausa manual do outro, com posição PCM idêntica. O Play da tarefa selecionada retomou essa pausa explícita. Pausa e retomada individuais também funcionaram. Stop cancelou os dois trabalhos e encerrou o documento de áudio. |
+| 6. Erros, alertas e diagnósticos | EXECUTADO E VERIFICADO | Em cartão expandido com falha, detalhes fechados ocultaram o erro e os dados técnicos, enquanto o estado ficou sinalizado por cor. Ao abrir os detalhes, a mensagem integral e os indicadores voltaram a ficar acessíveis. |
+| 7. Identificação sem rótulos redundantes | EXECUTADO E VERIFICADO | Os cinco tipos conservaram ícone, cor, tooltip e nome acessível tanto no estado expandido quanto no recolhido. As prévias, o estado e os controles foram conferidos nos dois estados. |
+| 8. Texto sem caixa | EXECUTADO E VERIFICADO | Transcrição e editor foram inspecionados com fundo transparente e borda de 0 px. O Chrome executou seleção e rolagem na transcrição e no editor, e confirmou uma edição no registro da tarefa. |
+| 9. HUD contextual | EXECUTADO E VERIFICADO | Em 675 × 680, a barra manteve 46 × 551 px. O indicador passou de 533 px em repouso para 104 px com controles visíveis. Foram exercitados inércia e hit test dos controles ocultos, hover, Tab, Enter, menus, arraste e toque. A geometria também se manteve em 360 × 280. |
+
+## 07H, preservação e limites
+
+**07H — NÃO EXECUTADO quanto à verificação formal de toda a especificação.** A árvore principal, os títulos indexados das issues de orquestração e os caminhos locais de checkpoint e entrega consultados não forneceram a 07H. O ensaio conferiu o HUD contextual, as cinco identidades, a reatividade e o fluxo de avisos observáveis. Falta obter a especificação 07H, cotejar seus requisitos com o resultado e executar eventuais cenários adicionais.
+
+Os hashes dos arquivos conferidos do motor, roteador, worklets, VAD, registro, recuperação, observabilidade e distribuição permaneceram iguais. O ensaio de áudio reutilizou o PCM sintético e o IPC existente. A maior taxa média observada no receptor foi de 13,2 amostras por segundo. A fixture técnica abriu acesso ao player offscreen apenas na cópia de teste. Os comandos passaram pelo roteador e pelo worklet e foram confirmados pelo estado do contexto, ACK e posição PCM, com saída acústica desativada no ambiente técnico. A regressão focal Node passou em 88 de 88 casos. O código oficial ficou sem commit.
+
+**NÃO VERIFICADO** com microfone físico, saída acústica, provedor externo ou no perfil pessoal. A instalação existente não foi recarregada, pois a execução não confirmou que as tarefas e a coleta estavam encerradas.
