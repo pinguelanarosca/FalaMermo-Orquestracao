@@ -8,7 +8,7 @@ O contexto do Decision recomeça após descartes e timeouts, mantendo a ordenaç
 | --- | --- |
 | Testes focais Node | 124 aprovações. |
 | Bateria ampla Node | 218 aprovações em 242 casos. Os mesmos 24 casos falharam na comparação com o checkpoint. |
-| Integração Chrome em perfis isolados | 24 cenários de finalização e inserção e 8 cenários da bateria de integração aprovados, com provedor simulado. |
+| Integração Chrome em perfis isolados | 23 cenários de finalização e inserção e 8 cenários da bateria de integração aprovados, com provedor simulado. |
 | Replay PCM local | No recorte de 31,2 s, os bytes encaminhados pelo segmentador corresponderam à entrada, sem duplicação e incluindo corte por máximo. No outro recorte, as amostras estavam zeradas na origem e nenhum bloco chegou ao transporte. |
 | Timeout observado | A fila aceitou os pacotes e as duas sessões registraram envio local, sem candidata conclusiva. O áudio foi preservado no armazenamento local. |
 
