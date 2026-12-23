@@ -34,3 +34,18 @@ A seleção automática de um lado poderia eliminar comportamento do outro. A so
 Não houve push, nova tag, versão, pacote ou release. main permanece preservada e o commit acumulado está apenas local. A integração funcional dos conflitos é o impedimento à publicação.
 
 Homologação remota das últimas correções e de fala acelerada em condições reais, origem dos timeouts de produção, causa da captura zerada e TARGET_REMOVED após substituição do elemento continuam pendentes. Recuperação de hipóteses de timeout foi verificada somente no ambiente controlado.
+
+
+## Continuação autorizada e publicação concluída
+
+A prevalência integral da árvore local foi autorizada. O merge 80c3f69 preservou a árvore de 93c5022 sem diferenças, integrando o histórico remoto pela estratégia ours. main recebeu esse merge por fast-forward. O commit final dd3d8b3d2b1090699a88fdb3d4aa0d7dc3815bca altera somente metadados de publicação para 1.0.11. Arquivos locais fora do inventário público permanecem locais.
+
+143/143 testes focais e de publicação passaram nesta execução. O verificador aprovou 200 arquivos e zero achados nos padrões de segredos. O pacote extraído aprovou igualdade com os arquivos de origem, integridade ZIP, sintaxe e recursos MV3. Sem novas alterações funcionais.
+
+main e a tag anotada v1.0.11 foram confirmadas remotamente no commit final. Release publicada com ZIP de 6514474 bytes e checksum. Digest remoto do ZIP corresponde ao SHA-256 local 96d5febdce57cf5b1f947e92960aee578abc134f04c865cff82453784016a46c.
+
+Release https://github.com/pinguelanarosca/FalaMermo/releases/tag/v1.0.11
+Commit https://github.com/pinguelanarosca/FalaMermo/commit/dd3d8b3d2b1090699a88fdb3d4aa0d7dc3815bca
+Artefato https://github.com/pinguelanarosca/FalaMermo/releases/download/v1.0.11/FalaMermo-v1.0.11.zip
+
+As pendências reais anteriormente registradas continuam abertas e constam das notas. Não houve recarga ou reinstalação. A falha inicial de push por caminho obsoleto do credential helper foi resolvida com configuração somente no comando, usando gh instalado.
