@@ -49,3 +49,10 @@ A intervenção está na worktree `visual/hud`, baseada no commit `93c5022091eba
 ## Limites
 
 **NÃO VERIFICADO** o cotejo visual com a referência privada, o uso com provedor externo, microfone físico ou instalação de produção. A base oficial conservou o commit, a branch e as alterações concorrentes durante a intervenção. A extensão oficial de produção não foi recarregada nem reinstalada nesta intervenção. O código da extensão visual ficou sem commit e sem merge.
+
+## Ajuste de 18 px e alinhamento
+
+- **EXECUTADO.** Play/Pause, volume e velocidade passaram de 16 para 18 px de altura. A linha acompanha os controles, e o rótulo Detalhes da tarefa usa alinhamento flexível centralizado, sem padding ou margem de deslocamento. As larguras de 20, 40 e 36 px e o raio de 4 px foram mantidos.
+- **VERIFICADO.** No Chrome 159.0.8154.112 isolado, em 320 × 260 px, o rótulo e os controles compartilharam os mesmos limites verticais e ficaram separados por 4,84 px na horizontal. A abertura dos detalhes preservou o alinhamento. O fechamento por clique no cenário automatizado não foi confirmado. A comparação em cinco níveis sobre fundos claros e escuros voltou a confirmar a transparência. Play/Pause, retomada, 40 ajustes de volume e o ciclo de 16 velocidades passaram no ensaio focal.
+- **Evidência local.** Captura `depois-minimo.png` e medidas em `depois-geometria-transparencia.json`.
+- **VERIFICADO.** Sintaxe e `git diff --check` passaram. A recarga pelo script solicitado atingiu somente a extensão visual no Profile 7. O Chrome reinjetou os arquivos em uma aba temporária, encerrada ao fim. As abas existentes não foram atualizadas.
