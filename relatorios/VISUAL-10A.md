@@ -9,7 +9,7 @@ A intervenção está na worktree `visual/hud`, baseada no commit `93c5022091eba
 | Glass e controles de janela | **EXECUTADO.** O código de animação, identidade por tarefa, status e controles de janela foi preservado. Expansão, recolhimento e maximização na mesma aba foram verificados no Chrome. |
 | Rodapé ao lado de Detalhes da tarefa | **VERIFICADO.** Em viewport de 320 × 260 px e painel de 232 px, o rodapé mediu 200 px. O espaço entre Detalhes e o primeiro botão foi de 3,25 px. Os controles mantiveram largura e altura durante os ciclos. A abertura dos detalhes foi exercitada. |
 | Play/Pause | **VERIFICADO.** Botão único com triângulo e duas barras, conforme o estado. A retomada ocorreu no mesmo frame PCM da pausa (12416) e o provedor de teste registrou um único turno. |
-| Volume | **VERIFICADO.** Botão único com seleção cíclica entre 0% e 100%, em passos de 5 pontos percentuais. Os 21 níveis foram conferidos no indicador, no registro e no ganho do player. |
+| Volume | **VERIFICADO.** A cápsula Glass tem dois botões, − e +, e um alto-falante vetorial indicativo. A versão atual conserva os 21 níveis, em passos de 5 pontos percentuais, e trava nos limites. O teste confirmou os níveis no registro e no ganho do player. |
 | Velocidade | **VERIFICADO.** Botão único com chevrons fixos e multiplicador. Os 16 níveis de 0,5× a 2,0×, com passo de 0,1×, foram conferidos no indicador, no registro e no player, inclusive a volta de 2,0× para 0,5×. |
 | Controles redundantes | **VERIFICADO.** O cartão de narração ficou sem setas de avanço e retrocesso, Stop e sliders. As setas da barra global permaneceram presentes. O ditado sem narração não exibiu indicadores de áudio. |
 
@@ -19,6 +19,22 @@ A intervenção está na worktree `visual/hud`, baseada no commit `93c5022091eba
 - Pares comparativos disponíveis nos artefatos da execução entregues no chat: `antes-rodape-desktop.png` e `depois-rodape-desktop.png`, `antes-rodape-minimo.png` e `depois-rodape-minimo.png`. As medidas e os ciclos estão em `rodape-resultados.json`.
 - `node --check global-hud.js` e `git diff --check` passaram.
 - `global-hud-view.test.cjs`, executada com o carregador CommonJS local, registrou 45 testes aprovados e uma falha na base e na worktree. A falha de Play/Pause na barra global já existia e ficou fora do escopo.
+
+## Ajuste pontual da cápsula
+
+- **EXECUTADO.** O volume passou a usar uma cápsula Glass com −, alto-falante vetorial e +. O ícone é indicativo. O rodapé deixou de exibir segmentos, porcentagem e slider de volume. O desenho e os comandos de Play/Pause e velocidade foram preservados.
+- **VERIFICADO.** No Chrome 159.0.8154.112, com perfil isolado e PCM sintético, foram exercitados 20 decréscimos e 20 acréscimos. Os botões respeitaram os limites inferior e superior sem reiniciar o ciclo. Cliques no alto-falante conservaram o volume.
+- **VERIFICADO.** Em viewport de 320 × 260 px, os controles e a linha Detalhes da tarefa mediram 22 px de altura, ante 30 px da versão anterior. O rodapé permaneceu em uma linha. O ensaio também confirmou novamente o ciclo completo de velocidade e a retomada no frame PCM 12416.
+- **Evidências do ajuste.** Os pares locais são `antes-capsula-minimo.png` e `depois-capsula-minimo.png`, `antes-capsula-desktop.png` e `depois-capsula-desktop.png`. As medidas e os estados observados constam em `capsula-resultados.json`.
+- **Testes.** `node --check global-hud.js` e `git diff --check` passaram. A suíte unitária registrou 45 aprovações e a mesma falha preexistente de Play/Pause global.
+
+## Correção da transparência dos controles
+
+- **EXECUTADO.** Os fundos de Play/Pause, volume e velocidade passaram a usar a cor de elementos e o alfa de controle da barra vertical. O realce dos botões da cápsula também acompanha o alfa. O ajuste afeta apenas os controles do rodapé.
+- **VERIFICADO.** No Chrome 159.0.8154.112 em perfil isolado, o controle existente de transparência dos elementos atualizou os três fundos sem recarregar a aba. Os valores 0, 50 e 100 produziram alfas calculados de 0, 0,78 e 1, iguais aos da barra vertical, tanto no card quanto na janela maximizada. No nível 50, a versão anterior usava alfa 0,60 no card e 0,78 na barra.
+- **VERIFICADO.** A comparação de estilos no Chrome confirmou as mesmas dimensões, margens, preenchimentos internos, bordas, cores de primeiro plano e conteúdo dos controles. O teste repetiu os 40 passos de volume, os limites, o clique inerte no ícone, o ciclo de velocidade e a retomada de áudio.
+- **Evidências.** Os arquivos locais `depois-transparencia-0.png`, `depois-transparencia-50.png` e `depois-transparencia-100.png` registram o card. Os arquivos `depois-maximizado-0.png`, `depois-maximizado-50.png` e `depois-maximizado-100.png` registram a janela da tarefa. As leituras de estilos estão em `antes-transparencia.json` e `depois-transparencia.json`.
+- **Testes.** `node --check global-hud.js` e `git diff --check` passaram. A suíte unitária teve 45 aprovações e manteve a falha preexistente de Play/Pause global.
 
 ## Limites
 
