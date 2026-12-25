@@ -8,6 +8,6 @@ A galeria cria instâncias apenas para os canvases que entram na área visível 
 
 O ensaio direcionado `VISUAL_ROOT=/home/Alee/Dev/FalaMermo-HUD-Visual FALAMERMO_VISUAL10C_RAIL_ONLY=1 node /tmp/visual10e1-r4tGjv/controls-chrome.cjs`, as checagens de sintaxe e `git diff --check` terminaram com código 0. O ensaio de renderização individual dos 140 desenhos da 10E não foi repetido.
 
-**RECARREGADO — NÃO**. O script original abortou antes da recarga porque detectou uma aba preexistente da própria extensão visual. O script protege essa aba contra fechamento durante a recarga. A recarga exclusiva do Profile 7 permanece pendente. As abas preexistentes permaneceram intactas.
+**RECARREGADO — NÃO**. O script original abortou antes da recarga porque detectou uma aba preexistente da própria extensão visual. O script protege essa aba contra fechamento durante a recarga. A recarga exclusiva do Profile 7 permanece pendente. Na retomada, a primeira tentativa expirou na conexão com o DevTools. A segunda alcançou a verificação de abas e abortou novamente ao detectar uma página da extensão visual aberta. As abas preexistentes permaneceram intactas.
 
 **PUBLICADO** — Somente este relatório no repositório de orquestração. Código da extensão sem commit ou merge.
